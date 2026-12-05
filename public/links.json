@@ -80,7 +80,14 @@
 		  "imgurl": "https://scophire.space/logo/icon.png",
 		  "siteurl": "https://scophire.space/",
 		  "desc": "Flint Scophire 的个人博客"
-		}
+		},
+        {
+          
+          "title": "tinkerlog",
+		  "imgurl": "https://avatars.githubusercontent.com/u/260002524",
+		  "siteurl": "https://yrqspace.github.io/",
+		  "desc": "一个人的自留地"
+        }
       ]
     },
     {
